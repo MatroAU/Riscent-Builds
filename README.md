@@ -14,6 +14,8 @@ Up to four players can play together. Download the same build. The host selects 
 
 ## Update
 
-Close the game and extract the new ZIP to a fresh folder. Your characters stay in `%LOCALAPPDATA%\Schlebians\saves`. The download link above always points to the latest release.
+The game checks GitHub when it starts. The main menu shows your build number. Choose **Download update** when a newer build is available. You can keep playing during the download. Return to the main menu and choose **Restart to update** when ready. If GitHub is offline, you can still play.
+
+If your menu has no update button, download the latest ZIP once. Extract the whole ZIP into a fresh folder you can write to. Keep Build.txt beside Schlebians.exe. Your characters stay in `%LOCALAPPDATA%\Schlebians\saves`. The download link above always points to the latest release.
 
 [Browse all builds](https://github.com/MatroAU/Schlebians-Builds/releases)
