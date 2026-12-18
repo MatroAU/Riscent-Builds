@@ -1,21 +1,25 @@
-# Schlebians
+# Riscent
 
-**[Download Schlebians for Windows x64](https://github.com/MatroAU/Schlebians-Builds/releases/latest/download/Schlebians-Windows-x64.zip)**
+**[Download Riscent for Windows x64](https://github.com/MatroAU/Riscent-Builds/releases/latest/download/Riscent-Windows-x64.zip)**
 
-1. Choose **Extract All** on the ZIP.
-2. Open the extracted folder and run **Schlebians.exe**.
-3. Choose **Play solo** or **Host co-op**. Press **E** to wake up.
+![Riscent on Eclipse Ridge. The assassin’s eye shines from the mountain above the name.](Riscent.png)
 
-Use **A** and **D** to move, **Space** to jump, and the mouse to aim and attack. Press **Esc** for the menu.
+1. Close any running copy of the game.
+2. Choose **Extract All** on the ZIP. Use a fresh folder you can write to.
+3. Open the folder and run **Riscent.exe**. Keep **Build.txt** beside it.
+
+**Upgrading from before the rename?** Download this ZIP once. On first launch, Riscent copies your characters and settings into `%LOCALAPPDATA%\Riscent\saves`. Your original files stay in place. If a file already exists in the new folder, Riscent keeps it.
+
+## Play
+
+Choose **Play solo** and select or create a character. Press **E** to skip the opening. Once the assassin sits on Eclipse Ridge, press **E** to wake up. Use **A** and **D** to move, **Space** to jump and the mouse to aim and attack. Press **Esc** for the menu.
 
 ## Play with friends
 
-Up to four players can play together. Download the same build. The host selects **Copy game code** and sends the code privately. Guests copy it and select **Join from clipboard**. See COOP.md in the ZIP for more controls.
+Up to four players can play together. Everyone needs the same build. Choose **Host co-op**, pick a character and share the new five-letter code privately. Guests choose **Join co-op** and type the code or press **Ctrl + V**. See **COOP.md** in the ZIP for more controls.
 
 ## Update
 
-The game checks GitHub when it starts. The main menu shows your build number. Choose **Download update** when a newer build is available. You can keep playing during the download. Return to the main menu and choose **Restart to update** when ready. If GitHub is offline, you can still play.
+The main menu shows your build number. Choose **Download update** when a new build is available. You can play during the download. Return to the main menu and choose **Restart to update** when ready. If GitHub is offline, you can still play.
 
-If your menu has no update button, download the latest ZIP once. Extract the whole ZIP into a fresh folder you can write to. Keep Build.txt beside Schlebians.exe. Your characters stay in `%LOCALAPPDATA%\Schlebians\saves`. The download link above always points to the latest release.
-
-[Browse all builds](https://github.com/MatroAU/Schlebians-Builds/releases)
+[Browse all builds](https://github.com/MatroAU/Riscent-Builds/releases)
